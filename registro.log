@@ -1,0 +1,13 @@
+2026-12-05 10:45:37 - INFO - === SISTEMA DE GESTIÓN DE RESERVAS — SOFTWARE FJ INICIADO ===
+2026-12-05 10:45:37 - INFO - ✅ Cliente registrado: María López (ID: 1001)
+2026-12-05 10:45:37 - ERROR - ❌ Error de validación al registrar cliente: El correo electrónico no tiene un formato válido.
+2026-12-05 10:45:37 - ERROR - ❌ Ya existe un cliente con identificador: 1001
+2026-12-05 10:45:37 - INFO - ✅ Servicio registrado: Sala de Conferencias A (Código: S001)
+2026-12-05 10:45:37 - INFO - ✅ Servicio registrado: Portátil HP (Código: E001)
+2026-12-05 10:45:37 - INFO - ✅ Servicio registrado: Asesoría en Programación (Código: A001)
+2026-12-05 10:45:37 - INFO - 📝 Reserva creada — N°1 — Cliente: María López — Servicio: Sala de Conferencias A
+2026-12-05 10:45:37 - INFO - ✅ Reserva 1 CONFIRMADA — Cliente: María López — Servicio: Sala de Conferencias A — Costo: $150,000.00
+2026-12-05 10:45:37 - ERROR - ❌ Error al crear reserva: La duración debe ser mayor a cero.
+2026-12-05 10:45:37 - ERROR - ❌ Error al crear reserva: No existe cliente con ID: 9999
+2026-12-05 10:45:37 - ERROR - ❌ Error al crear reserva: No existe servicio con código: XYZ999
+2026-12-05 10:45:37 - INFO - 🚫 Reserva 1 CANCELADA — Motivo: Cambio de horario por el cliente
